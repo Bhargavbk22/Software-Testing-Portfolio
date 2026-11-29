@@ -15,7 +15,7 @@
 | Automated integration tests (Spring context, MockMvc, H2) | 18 | 18 | 0 | `surefire-report.html` |
 | **Automated total (`mvn clean test`, 25 Nov 2026)** | **141** | **141** | **0** | `06_Test_Reports/`, `mvn-test-output-25Nov2026.txt` |
 | Postman API run (24 Nov 2026), 65 requests | 68 assertions | 68 | 0 | `postman-run-summary.png`, `postman-run.json` |
-| Manual UI execution, claim workflow | ___ | ___ | ___ | `Manual_Test_Execution.md`, `07_Screenshots/` |
+| Manual UI execution, claim workflow | 6 | 6 | 0 | `Manual_Test_Execution.md`, `07_Screenshots/` |
 
 ## 2. Results by technique (automated evidence)
 
