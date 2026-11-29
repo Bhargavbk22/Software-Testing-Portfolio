@@ -4,18 +4,18 @@
 
 | Name | USN |
 |---|---|
-| Bhargav B K | 1MS23IS028 |
-| Chirag B K | 1MS23IS035 |
 | Ananda K | 1MS23IS013 |
+| Bhargav B K | 1MS23IS028 |
+| Chirag | 1MS23IS035 |
+| Gagan R | 1Ms23is040 |
+
 
 | | |
 |---|---|
 | **Subject** | Software Testing |
 | **Department** | Information Science and Engineering |
 | **Semester / Section** | _VII_ |
-| **Institution** | _Ramaiah Institute of Technology_ |
-| **Faculty** | _Kavya_ |
-| **Academic Year** | _2026 _ |
+
 
 ---
 
@@ -178,9 +178,10 @@ URL, and run the collection with the backend running.
 
 | Member | Contribution |
 |---|---|
-| Bhargav B K | _<fill in>_ |
-| Chirag B K | _<fill in>_ |
-| Ananda K | _<fill in>_ |
+| Bhargav B K | Test planning and documentation |
+| Chirag B K |Test case design |
+| Ananda K | Test execution and automation |
+| Gagan R | Defect reporting and final analysis |
 
 ---
 
