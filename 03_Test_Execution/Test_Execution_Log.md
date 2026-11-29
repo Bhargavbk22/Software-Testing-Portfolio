@@ -2,8 +2,8 @@
 
 | Run | Date | Build/commit | Environment | Suite | Executed | Passed | Failed | Blocked | Tester | Evidence |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 25 Nov 2026 | `<paste output of: git log -1 --format=%h>` | JDK 21.0.9, Maven 3.9.12, H2 in-memory, Windows 10 | `mvn clean test` (123 unit + 18 integration) | 141 | 141 | 0 | 0 | Bhargav B K | `06_Test_Reports/surefire-report.html`, `06_Test_Reports/surefire-report-summary.png`, `03_Test_Execution/mvn-test-output-25Nov2026.txt` |
-| 2 | 24 Nov 2026 | same build | MySQL 8, backend on port 8081, Postman Runner | Postman collection (65 requests) | 68 test assertions | 68 | 0 | 0 | Bhargav B K | `03_Test_Execution/postman-run-summary.png`, `03_Test_Execution/postman-run.json` |
+| 1 | 25 Nov 2026 | `<paste output of: git log -1 --format=%h>` | JDK 21.0.9, Maven 3.9.12, H2 in-memory, Windows 10 | `mvn clean test` (123 unit + 18 integration) | 141 | 141 | 0 | 0 | Chirag B K| `06_Test_Reports/surefire-report.html`, `06_Test_Reports/surefire-report-summary.png`, `03_Test_Execution/mvn-test-output-25Nov2026.txt` |
+| 2 | 24 Nov 2026 | same build | MySQL 8, backend on port 8081, Postman Runner | Postman collection (65 requests) | 68 test assertions | 68 | 0 | 0 | Gagan R | `03_Test_Execution/postman-run-summary.png`, `03_Test_Execution/postman-run.json` |
 | 3 | 25 Nov 2026 | same build | Chrome (normal + incognito), frontend :5173, backend :8081, MySQL 8 | Manual UI: claim workflow on seeded Grey Hoodie (11 steps) | 6 recorded so far | 6 | 0 | 0 | Bhargav B K | `03_Test_Execution/Manual_Test_Execution.md`, `07_Screenshots/` |
 
 ## Notes
