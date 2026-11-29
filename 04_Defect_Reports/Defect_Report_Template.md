@@ -1,7 +1,5 @@
 # Defect Reports — Digital Lost and Found Management System
 
-Team: Bhargav B K (1MS23IS028), Chirag B K (1MS23IS035), Ananda K (1MS23IS013)
-Blank format: `Defect_Report_Template.md`
 
 ## Defect summary
 
