@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Application | Digital Lost and Found Management System |
-| Team | Bhargav B K (1MS23IS028), Chirag B K (1MS23IS035), Ananda K (1MS23IS013) | Gagan R (1MS23IS040) |
+| Team | Bhargav B K (1MS23IS028), Chirag B K (1MS23IS035), Ananda K (1MS23IS013)  Gagan R (1MS23IS040) |
 | Test period | 23 Nov 2026 – 25 Nov 2026 |
 | Environment | JDK 21.0.9, Maven 3.9.12, Windows 10, Chrome, MySQL 8 (manual and Postman), H2 in-memory (automated) |
 
